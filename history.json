@@ -1,0 +1,72 @@
+[
+  {
+    "id": "0f925811-7286-4dd0-807c-2c2fe97a2d57",
+    "timestamp": "2026-03-31T20:44:33.371713",
+    "request_type": "parse",
+    "request_summary": "URL: https://www.renins.ru/insurance/staff/dms/",
+    "response_summary": "Сайт предлагает современное и удобное решение для добровольного медицинского страхования, но нуждает"
+  },
+  {
+    "id": "070f6d0f-f9e5-4dfa-9b69-6d94a682edad",
+    "timestamp": "2026-03-31T20:15:08.059704",
+    "request_type": "parse",
+    "request_summary": "URL: https://reso.ru/corporate/medicine/",
+    "response_summary": "Сайт представляет собой современную платформу для предоставления медицинских услуг, но нуждается в о"
+  },
+  {
+    "id": "7b60b113-bf74-4287-b31b-b16fa7ffa337",
+    "timestamp": "2026-03-31T20:14:43.272108",
+    "request_type": "parse",
+    "request_summary": "URL: https://example.com",
+    "response_summary": "Сайт выполняет свою основную функцию, но имеет значительные недостатки в дизайне и взаимодействии. Р"
+  },
+  {
+    "id": "7bea8d9c-fe6b-419e-87b4-5a8c3ad2e5e7",
+    "timestamp": "2026-03-31T13:02:39.622439",
+    "request_type": "parse",
+    "request_summary": "URL: https://example.com",
+    "response_summary": "Сайт выполняет свою основную функцию, но требует улучшений в дизайне и содержании для повышения вовл"
+  },
+  {
+    "id": "0ed40d8c-b878-4bf1-9f37-590120d87b2c",
+    "timestamp": "2026-03-31T13:00:45.192986",
+    "request_type": "parse",
+    "request_summary": "URL: https://reso.ru/corporate/medicine/",
+    "response_summary": "Сайт компании РЕСО-Гарантия предлагает удобный интерфейс и информативный контент, однако есть возмож"
+  },
+  {
+    "id": "8cf2afc3-3b42-496a-8e20-ca0fa27046e6",
+    "timestamp": "2026-03-31T12:54:10.577185",
+    "request_type": "parse",
+    "request_summary": "URL: https://www.alfastrah.ru/corporate/msb/dms/",
+    "response_summary": "Страница недоступна из-за ошибки 403, что делает невозможным анализ дизайна и функциональности. Реко"
+  },
+  {
+    "id": "5f127d14-ed22-4542-a8a7-b2430a4a067e",
+    "timestamp": "2026-03-31T12:52:32.543128",
+    "request_type": "parse",
+    "request_summary": "URL: https://www.sogaz.ru/corporate/staff/voluntary/",
+    "response_summary": "Сайт АО СОГАЗ предлагает конкурентоспособные услуги ДМС для сотрудников, однако нуждается в улучшени"
+  },
+  {
+    "id": "38464fb7-a121-4438-a072-18fe610fdf8f",
+    "timestamp": "2026-03-31T12:44:18.390193",
+    "request_type": "parse",
+    "request_summary": "URL: https://example.com",
+    "response_summary": "Сайт представляет собой простой ресурс, который четко выполняет свою функцию, но нуждается в улучшен"
+  },
+  {
+    "id": "6b03d0d7-bbf7-4152-a22d-6045d38641d6",
+    "timestamp": "2026-03-31T12:38:31.916744",
+    "request_type": "parse",
+    "request_summary": "URL: https://www.ingos.ru/",
+    "response_summary": "Сайт Ингосстраха предлагает современный и удобный интерфейс с разнообразием услуг. Тем не менее, ест"
+  },
+  {
+    "id": "e1b1b6ee-5c1d-4353-96f6-c8497c102c42",
+    "timestamp": "2026-03-31T12:38:05.203450",
+    "request_type": "parse",
+    "request_summary": "URL: https://www.reso.ru/",
+    "response_summary": "Сайт РЕСО-Гарантия имеет современный и привлекательный дизайн, хорошую навигацию и предлагает разноо"
+  }
+]
